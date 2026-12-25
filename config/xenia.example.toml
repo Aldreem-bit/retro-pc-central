@@ -1,0 +1,8 @@
+# Xenia Canary - adjusted keys only; the rest stays default.
+anisotropic_override = 4
+texture_cache_memory_limit_soft = 768
+texture_cache_memory_limit_hard = 1536
+
+
+
+
