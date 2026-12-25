@@ -1,0 +1,8 @@
+# xemu - display quality only. Renderer intentionally left at the
+# default OpenGL path; see docs/performance.md.
+[display.quality]
+surface_scale = 2
+
+
+
+
